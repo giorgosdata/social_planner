@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Content Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>📅 Social Content Planner</h1>
+
+    <div class="form">
+      <input id="title" placeholder="Post title">
+      <textarea id="caption" placeholder="Caption"></textarea>
+      <input id="hashtags" placeholder="#hashtags">
+
+      <div class="ai-row">
+        <select id="tone">
+          <option value="">Tone: auto</option>
+          <option value="funny">Funny</option>
+          <option value="motivational">Motivational</option>
+          <option value="educational">Educational</option>
+          <option value="edgy">Edgy</option>
+        </select>
+        <button id="aiBtn" type="button">Generate caption with AI 🤖</button>
+      </div>
+
+      <input id="date" type="date">
+      <button id="addBtn">Add Post</button>
+    </div>
+
+    <div id="aiSuggestions" class="ai-suggestions"></div>
+
+    <h2>Your posts</h2>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="planned">Planned</button>
+      <button class="filter-btn" data-filter="posted">Posted</button>
+    </div>
+
+    <div class="calendar-section">
+      <div class="calendar-header">
+        <button id="prevMonthBtn" class="nav-btn">‹</button>
+        <span id="calendarLabel"></span>
+        <button id="nextMonthBtn" class="nav-btn">›</button>
+        <button id="clearDateBtn" class="clear-btn">Clear date</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+    </div>
+
+    <h3 id="listTitle">Posts list</h3>
+    <div id="posts" class="posts"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
